@@ -1,7 +1,5 @@
 this issue will try to sum things up about where Daikoku is going, what Daikoku can be and how everything will work.
 
-# Roadmap
-
 ## versioning
 
 To following Otoroshi versioning, after releasing 1.5.0 we plan to make a new release immediately with version number 16.0.0 as previous minor version where actually major ones.
