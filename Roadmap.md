@@ -18,6 +18,7 @@ In the future, compatibility with Otoroshi will be correlated with major version
 * Support full mailing customization ([#271](https://github.com/MAIF/daikoku/issues/271))
 * Support tenant description as HTML ([#288](https://github.com/MAIF/daikoku/issues/288))
 * Support translation overwritting (by tenant) ([#289](https://github.com/MAIF/daikoku/issues/289))
+* Full front office rewritting by web component & full customization by code (by tenant) ([#291](https://github.com/MAIF/daikoku/issues/291))
 
 ## New UI
 * Improve user experience
