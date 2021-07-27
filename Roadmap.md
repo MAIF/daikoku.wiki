@@ -6,12 +6,12 @@ To following Otoroshi versioning, after releasing 1.5.0 we plan to make a new re
 In the future, compatibility with Otoroshi will be correlated with major versions.
 
 ## Otoroshi v1.5.0
-* Use otoroshi services instead of service groups in plans subscriptions ([#55](https://github.com/MAIF/daikoku/issues/55))
-* Link a subscription plan to n services/service groups ([#119](https://github.com/MAIF/daikoku/issues/119))
+* ~Use otoroshi services instead of service groups in plans subscriptions ([#55](https://github.com/MAIF/daikoku/issues/55))~
+* ~Link a subscription plan to n services/service groups ([#119](https://github.com/MAIF/daikoku/issues/119))~
 
 ## Daikoku improvement
-* API versioning ([#269](https://github.com/MAIF/daikoku/issues/269))
-* API key aggregation ([#270](https://github.com/MAIF/daikoku/issues/270))
+* ~API versioning ([#269](https://github.com/MAIF/daikoku/issues/269))~
+* ~API key aggregation ([#270](https://github.com/MAIF/daikoku/issues/270))~
 * Third-Party Payment module support ([#15](https://github.com/MAIF/daikoku/issues/15))
 
 ## Customization
