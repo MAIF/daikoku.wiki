@@ -27,7 +27,7 @@ In the future, compatibility with Otoroshi will be correlated with major version
 * add better feedback on all daikoku forms ([#25](https://github.com/MAIF/daikoku/issues/25))
 * display api categories on home page ([#48](https://github.com/MAIF/daikoku/issues/48))
 
-## in the future
+## In the future
 *  integrate other API gateway than Otoroshi ([#326](https://github.com/MAIF/daikoku/issues/326)) 
 
 
