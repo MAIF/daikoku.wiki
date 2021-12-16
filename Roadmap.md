@@ -14,7 +14,7 @@ In the future, compatibility with Otoroshi will be correlated with major version
 * ~API key aggregation ([#270](https://github.com/MAIF/daikoku/issues/270))~
 * Third-Party Payment module support ([#15](https://github.com/MAIF/daikoku/issues/15))
 * ~Use GraphQL to list APIs for better performances ([#297](https://github.com/MAIF/daikoku/issues/297)~
-* Use GraphQL more (forEach front GET request)
+* Use GraphQL more, forEach front GET request. ([#366](https://github.com/MAIF/daikoku/issues/366)
 
 ## Customization
 * ~Support full mailing customization ([#271](https://github.com/MAIF/daikoku/issues/271))~
