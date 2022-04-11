@@ -10,6 +10,7 @@ In the future, compatibility with Otoroshi will be correlated with major version
 * ~Link a subscription plan to n services/service groups ([#119](https://github.com/MAIF/daikoku/issues/119))~
 
 ## Daikoku improvement
+* API groups ([#402](https://github.com/MAIF/daikoku/issues/402))
 * ~API versioning ([#269](https://github.com/MAIF/daikoku/issues/269))~
 * ~API key aggregation ([#270](https://github.com/MAIF/daikoku/issues/270))~
 * Third-Party Payment module support ([#15](https://github.com/MAIF/daikoku/issues/15))
@@ -21,10 +22,10 @@ In the future, compatibility with Otoroshi will be correlated with major version
 * ~Support tenant description as HTML ([#288](https://github.com/MAIF/daikoku/issues/288))~
 * ~Support translation overwritting (by tenant) ([#289](https://github.com/MAIF/daikoku/issues/289))~
 * Full front office rewritting by web component & full customization by code (by tenant) ([#291](https://github.com/MAIF/daikoku/issues/291))
-* Provide a CMS to let tenant admins build custom daikoku pages.
+* ~Provide a CMS to let tenant admins build custom daikoku pages.~
 
 ## New UI
-* Improve user experience
+* Improve user experience - front & back - new Sidebar ([#403](https://github.com/MAIF/daikoku/issues/403))
 * Improve user experience for admin page ([#95](https://github.com/MAIF/daikoku/issues/95))
 * add better feedback on all daikoku forms ([#25](https://github.com/MAIF/daikoku/issues/25))
 * display api categories on home page ([#48](https://github.com/MAIF/daikoku/issues/48))
